@@ -6,7 +6,7 @@ A profitability and delivery dashboard for a UAE printing and signage business. 
 
 > **Data note:** The data is synthetic practice data generated for learning. It is not real company data.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](https://github.com/Sangeerthana-sudo/royal-vision-job-profitability/blob/main/Royalvision.png)
 
 ## Business questions
 1. What are profit and margin by service and by client industry?

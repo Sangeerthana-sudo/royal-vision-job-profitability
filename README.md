@@ -53,7 +53,7 @@ Unpaid Value = CALCULATE([Revenue], Jobs[PaymentStatus] <> "Paid")
 Custom columns in Power Query · margin and on-time KPIs · conditional formatting · drill-down · Top N filtering
 
 ## How to open
-1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
+1. Install [Power BI Desktop](https://github.com/Sangeerthana-sudo/royal-vision-job-profitability/blob/main/royalvision.pbix) (free, Windows).
 2. Open `Project2_RoyalVision.pbix`.
 3. If a data-source error appears: Home > Transform data > Data source settings > Change Source, and point to the `data/` folder.
 

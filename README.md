@@ -64,6 +64,3 @@ Custom columns in Power Query · margin and on-time KPIs · conditional formatti
 ├── images/dashboard.png
 └── data/
 ```
-
-## Author
-Kichu (Sangeerthana Parayi) · LinkedIn: _add your link_
